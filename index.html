@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>OFFDUTY Supply Co. — Casualwear from Los Angeles</title>
+  <meta name="description" content="Heavyweight tees, crewnecks, hoodies and sneakers, made in small batches in Los Angeles. Clothes for when you're off the clock.">
+  <link rel="preload" as="image" href="https://reel-ref-try-the-look.vercel.app/assets/model-1-640.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/hero-runway.css">
+</head>
+<body>
+
+  <!-- ===== Barra in alto + header ===== -->
+  <div class="site-top shopify-section-group-header-group">
+    <div class="announce">Free shipping on orders over $100 · Free returns, always</div>
+    <header class="site-header">
+      <a href="./" class="brand" aria-label="OFFDUTY Supply Co. home">
+        <span class="brand-word">OFFDUTY<span class="brand-dot">.</span></span>
+        <span class="brand-sub">Supply Co. — Los Angeles</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#bestsellers">Shop</a>
+        <a href="#lookbook" aria-current="page">Lookbook</a>
+        <a href="#story" class="nav-extra">About</a>
+        <a href="#contact" class="nav-extra">Contact</a>
+      </nav>
+      <button class="bag-btn" type="button" data-open-bag aria-label="Open bag">
+        <svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M4 8h16l1 16H3L4 8zM8 8V6a4 4 0 0 1 8 0v2"/></svg>
+        <span data-cart-count>0</span>
+      </button>
+    </header>
+  </div>
+
+  <main>
+    <!-- ===== HERO "Try the Look." (costruita da js/hero-runway.js) ===== -->
+    <runway-section id="lookbook" class="rw rw--add-icon rw--popup rw--list has-dividers has-border"
+      data-feel="balanced" data-blur="true" data-style="ring" data-mstyle="classic"
+      data-fit="true" data-height-mode="original" data-mheight-mode="custom" data-mheight-vh="109"
+      data-autoplay="true" data-speed="5000" data-after-add="stay"
+      data-msg-choose="Pick a size for: [items]"
+      data-msg-error="Couldn’t add to bag. Please try again."
+      data-msg-soldout="Sold out"></runway-section>
+
+    <!-- ===== Collezioni ===== -->
+    <section class="block" id="collections" aria-labelledby="collections-title">
+      <div class="block-head">
+        <p class="eyebrow">Collections</p>
+        <h2 id="collections-title" class="display">Three ways to clock out.</h2>
+      </div>
+      <div class="collections">
+        <a class="collection" href="#bestsellers">
+          <span class="collection-num">01</span>
+          <span class="collection-name">The Uniform</span>
+          <span class="collection-copy">Everyday tees and crewnecks. Heavyweight cotton that gets better every wash.</span>
+          <span class="collection-link">Shop tees &amp; crews →</span>
+        </a>
+        <a class="collection" href="#bestsellers">
+          <span class="collection-num">02</span>
+          <span class="collection-name">After Hours</span>
+          <span class="collection-copy">Hoodies and light layers for cold nights in the canyon.</span>
+          <span class="collection-link">Shop hoodies →</span>
+        </a>
+        <a class="collection" href="#bestsellers">
+          <span class="collection-num">03</span>
+          <span class="collection-name">Low Miles</span>
+          <span class="collection-copy">Leather sneakers built for walking to nowhere in particular.</span>
+          <span class="collection-link">Shop sneakers →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Best seller (riempito da js/home.js) ===== -->
+    <section class="block block--bone" id="bestsellers" aria-labelledby="best-title">
+      <div class="block-head block-head--row">
+        <div>
+          <p class="eyebrow">Best sellers</p>
+          <h2 id="best-title" class="display">The ones that sell out.</h2>
+        </div>
+        <p class="block-note">Every piece made in small batches in Los Angeles.</p>
+      </div>
+      <ul class="product-grid" data-bestsellers role="list"></ul>
+    </section>
+
+    <!-- ===== La nostra storia ===== -->
+    <section class="block story" id="story" aria-labelledby="story-title">
+      <p class="eyebrow">Our story · Est. 2019</p>
+      <h2 id="story-title" class="display story-title">Built for doing nothing.<br>Seriously.</h2>
+      <div class="story-cols">
+        <p>OFFDUTY started in a garage in Echo Park, with two friends and one question: why are the clothes we change into after work never as good as the ones we wear to it?</p>
+        <p>So we made them better. Heavyweight cotton, relaxed fits, colors that look good faded. Everything is cut and sewn in small batches in Los Angeles, a few miles from our store on Sunset.</p>
+      </div>
+      <dl class="stats">
+        <div><dt>Made in</dt><dd>Los Angeles</dd></div>
+        <div><dt>Fabric weight</dt><dd>400 gsm</dd></div>
+        <div><dt>Returns</dt><dd>Free, always</dd></div>
+      </dl>
+    </section>
+
+    <!-- ===== Newsletter ===== -->
+    <section class="newsletter" aria-labelledby="news-title">
+      <h2 id="news-title" class="display">Get the drop first.</h2>
+      <p>New colors, restocks and the occasional bad joke. Once a month, max.</p>
+      <form class="news-form" data-newsletter novalidate>
+        <label class="sr-only" for="news-email">Email address</label>
+        <input id="news-email" type="email" placeholder="you@email.com" autocomplete="email" required>
+        <button type="submit">Sign up</button>
+      </form>
+      <p class="news-msg" data-news-msg role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-brand">
+      <span class="brand-word">OFFDUTY<span class="brand-dot">.</span></span>
+      <p>Clothes for when you're off the clock.</p>
+    </div>
+    <div>
+      <h3>Visit</h3>
+      <p>2418 Sunset Blvd<br>Silver Lake, Los Angeles, CA 90026</p>
+      <p>Mon–Sat 11am–8pm<br>Sun 11am–6pm</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p><a href="mailto:hello@offduty-supply.example">hello@offduty-supply.example</a><br>(323) 555-0147</p>
+      <p>Instagram @offduty.supply</p>
+    </div>
+    <p class="footer-legal">© 2026 OFFDUTY Supply Co. · Demo store — a design project, no real orders.</p>
+  </footer>
+
+  <!-- ===== Bag ===== -->
+  <dialog id="bag-dialog" aria-labelledby="bag-title">
+    <div class="bag-heading">
+      <h2 id="bag-title">Your bag</h2>
+      <button id="close-bag" type="button" aria-label="Close bag">×</button>
+    </div>
+    <p class="bag-note">Demo store — no orders or payments are processed.</p>
+    <div id="bag-items"></div>
+    <p id="bag-total"></p>
+    <button id="bag-checkout" type="button">Checkout</button>
+    <p id="bag-checkout-note" class="bag-note bag-checkout-note" hidden>This is a demo store — checkout isn't active.</p>
+  </dialog>
+  <div id="bag-status" role="status" aria-live="polite"></div>
+
+  <script src="./js/catalog.js"></script>
+  <script src="./js/bag.js"></script>
+  <script src="./js/home.js"></script>
+  <script src="./js/hero-runway.js" defer></script>
+</body>
+</html>
